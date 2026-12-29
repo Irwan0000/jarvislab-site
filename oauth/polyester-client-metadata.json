@@ -1,0 +1,14 @@
+{
+  "client_id": "https://raw.githubusercontent.com/Irwan0000/jarvislab-site/main/oauth/polyester-client-metadata.json",
+  "client_name": "Jarvis (Meta Muse)",
+  "client_uri": "https://github.com/Irwan0000/jarvislab-site",
+  "redirect_uris": [
+    "https://agent.meta.ai/api/hatch/oauth/callback",
+    "https://muse.ai/api/hatch/oauth/callback",
+    "https://muse.ai/connect/oauth-callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "account:read"
+}
